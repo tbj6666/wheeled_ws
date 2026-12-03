@@ -1,0 +1,24 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+target/
+*.o
+*.so
+*.a
+*.pyc
+__pycache__/
+.vscode/
+.idea/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# 敏感信息
+.env
+*.token
+token.txt
+.secret
