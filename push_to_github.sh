@@ -14,7 +14,7 @@
 set -euo pipefail
 
 # ---------------- 配置区（按需修改） ----------------
-GITHUB_USER="tb6666"                          # GitHub 用户名
+GITHUB_USER="tbj6666"                          # GitHub 用户名
 REPO_NAME="wheeled_ws"                      # 仓库名
 REPO_DESC="轮式机器人工作空间：app端/主控端/底盘控制/驱动/导航/路径规划"   # 仓库描述
 REPO_VISIBILITY="public"                    # public 公开 / private 私有
