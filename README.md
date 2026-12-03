@@ -28,6 +28,6 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/tb66/wheeled_ws.git
+git clone https://github.com/tb6666/wheeled_ws.git
 cd wheeled_ws
 ```
