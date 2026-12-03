@@ -86,7 +86,8 @@ else
 fi
 
 echo "==> 5/5 推送到 GitHub"
-git push -u origin "$DEFAULT_BRANCH"
+# 绕过本机代理直连（避免代理 502 导致推送失败）
+git -c http.proxy= -c https.proxy= push -u origin "$DEFAULT_BRANCH"
 
 # 推送后清理 URL 中的 token，避免长期留在 git 配置里
 git remote set-url origin "https://github.com/${GITHUB_USER}/${REPO_NAME}.git"
